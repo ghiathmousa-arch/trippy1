@@ -1,0 +1,56 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 4.5rem;
+  &.revers {
+    flex-direction: row-reverse;
+  }
+
+  .text {
+    width: 49%;
+  }
+  .images {
+    width: 49%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    img {
+      width: 49%;
+      height: 422px;
+      object-fit: cover;
+      transition: 0.3s ease-in-out;
+      &:hover {
+        transform: translateY(-16px);
+      }
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    &.revers {
+      flex-direction: column;
+    }
+    width: 100%;
+    flex-direction: column;
+    .text {
+      margin-bottom: 16px;
+      width: 100%;
+      h2 {
+        padding-bottom: 8px;
+        font-size: 24px;
+      }
+      p {
+        font-size: 12px;
+      }
+    }
+    .images {
+      width: 100%;
+      img {
+        height: 200px;
+      }
+    }
+  }
+}

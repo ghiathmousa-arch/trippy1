@@ -1,0 +1,26 @@
+.Section {
+  .title {
+    font-size: 3rem;
+    width: max-content;
+    margin: 0 auto;
+    padding-bottom: 6px;
+  }
+  .subTitle {
+    width: max-content;
+    margin: 0 auto;
+  }
+}
+@media (max-width: 600px) {
+  .Section {
+    text-align: center;
+    .title {
+      margin-top: 34px;
+      font-size: 24px;
+      width: 100%;
+    }
+    .subTitle {
+      font-size: 11px;
+      width: fit-content;
+    }
+  }
+}

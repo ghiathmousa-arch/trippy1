@@ -1,0 +1,1 @@
+export   let title={backgroundColor : "green",color:"white" ,width:"100"}
